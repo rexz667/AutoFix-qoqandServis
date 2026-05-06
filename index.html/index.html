@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>AutoFix — Автосервис</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to right, #0b0f19, #1e293b);
+      color: white;
+    }
+
+    header {
+      padding: 20px;
+      text-align: center;
+      background: rgba(0,0,0,0.5);
+      backdrop-filter: blur(10px);
+    }
+
+    header h1 {
+      font-size: 32px;
+      color: #38bdf8;
+    }
+
+    .hero {
+      height: 300px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: url('https://images.unsplash.com/photo-1515923162037-3a0c1b47c7a0') center/cover;
+      position: relative;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.6);
+      top: 0;
+      left: 0;
+    }
+
+    .hero h2 {
+      position: relative;
+      font-size: 36px;
+    }
+
+    .services {
+      display: flex;
+      gap: 20px;
+      padding: 40px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      width: 250px;
+      padding: 20px;
+      background: rgba(255,255,255,0.05);
+      border-radius: 15px;
+      backdrop-filter: blur(10px);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: #f97316;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0,0,0,0.5);
+      margin-top: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>AutoFix</h1>
+  <p>Damaslarni remont va Labo ga aylantirish</p>
+</header>
+
+<section class="hero">
+  <h2>Tez. Ishonchli. Sifatli.</h2>
+</section>
+
+<section class="services">
+  <div class="card">
+    <h3>🔧moshinalarni remonti</h3>
+    <p>Biz avtomobillaringizni sifatli va tezkor ta’mirlashni ta’minlaymiz. Har bir mijoz uchun individual yondashuv va kafolatlangan natija — bizning asosiy tamoyilimiz.</p>
+  </div>
+
+  <div class="card">
+    <h3>kuzov larni tuzatamiz</h3>
+    <p>Biz avtomobillarning kuzov qismlarini ta’mirlash va tiklash bo‘yicha professional xizmat ko‘rsatamiz. Har bir mashina biz uchun alohida e’tibor va sifat kafolatidir.</p>
+  </div>
+
+  <div class="card">
+    <h3>labo yasash</h3>
+    <p>Avariyadan chiqqan moshinalardan LABO yasash</p>
+  </div>
+</section>
+
+<footer>
+  <p>📞 +998 (99) 601 54-25</p>
+</footer>
+
+
+</body>
+</html>
